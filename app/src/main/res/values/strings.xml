@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Currency Conversion</string>
+    <string name="app_title">Chuyển đổi tiền tệ</string>
+    <string name="from_currency">Từ</string>
+    <string name="to_currency">Sang</string>
+    <string name="enter_amount">Nhập số tiền</string>
+    <string name="swap_currencies">Đổi chỗ các loại tiền tệ</string>
+</resources>
